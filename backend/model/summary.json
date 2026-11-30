@@ -1,0 +1,33 @@
+{
+  "model": "PAMP-7 v15.2",
+  "purpose": "research prototype",
+  "target": "daily migraine state",
+  "patients": 63,
+  "standard_triggers": [
+    "stress",
+    "oversleep",
+    "sleep_deprivation",
+    "exercise",
+    "fatigue",
+    "hormonal_change",
+    "emotional_change",
+    "weather_change",
+    "sunlight",
+    "noise",
+    "odor",
+    "alcohol",
+    "fasting",
+    "overeating",
+    "cheese_chocolate",
+    "caffeine",
+    "smoking",
+    "traveling"
+  ],
+  "python": "3.14.3",
+  "numpy": "2.5.3",
+  "pandas": "3.0.6",
+  "scipy": "1.18.1",
+  "scikit_learn": "1.9.1",
+  "joblib": "1.6.0",
+  "data_sha256": "31329b02603e962f553e26ab19e73e2ed9920377023fb4a2847ffa6e133e885e"
+}

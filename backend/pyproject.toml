@@ -1,0 +1,12 @@
+[tool.ruff]
+line-length = 130
+extend-exclude = ["app/ml/pamp7_v15_2_optimized.py"]  # original model file, kept byte-identical
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-p no:logging"
+filterwarnings = ["ignore::DeprecationWarning"]
